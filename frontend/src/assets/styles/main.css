@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom styles */
+body {
+  @apply bg-gray-50 text-gray-900;
+}
+
+/* Status colors */
+.status-passed {
+  @apply text-allure-passed;
+}
+
+.status-failed {
+  @apply text-allure-failed;
+}
+
+.status-broken {
+  @apply text-allure-broken;
+}
+
+.status-skipped {
+  @apply text-allure-skipped;
+}
+
+.status-unknown {
+  @apply text-allure-unknown;
+}
+
+/* Background status colors */
+.bg-status-passed {
+  @apply bg-allure-passed;
+}
+
+.bg-status-failed {
+  @apply bg-allure-failed;
+}
+
+.bg-status-broken {
+  @apply bg-allure-broken;
+}
+
+.bg-status-skipped {
+  @apply bg-allure-skipped;
+}
+
+.bg-status-unknown {
+  @apply bg-allure-unknown;
+}
